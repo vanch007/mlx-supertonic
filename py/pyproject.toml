@@ -1,20 +1,19 @@
 [project]
-name = "tts-onnx"
+name = "mlx-supertonic"
 version = "1.0.0"
-description = "TTS ONNX Inference"
+description = "Supertonic TTS inference on Apple Silicon MLX"
 requires-python = ">=3.10"
 dependencies = [
-    "onnxruntime==1.23.1",
     "numpy>=1.26.0",
     "soundfile>=0.12.1",
     "librosa>=0.10.0",
     "PyYAML>=6.0",
+    "mlx>=0.31.2",
 ]
 
-[tool.setuptools]
-py-modules = []
+[tool.setuptools.packages.find]
+include = ["mlx_supertonic*"]
 
 [build-system]
 requires = ["setuptools"]
 build-backend = "setuptools.build_meta"
-

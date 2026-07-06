@@ -1,4 +1,4 @@
-onnxruntime==1.23.1
+mlx>=0.31.2
 numpy>=1.26.0
 soundfile>=0.12.1
 librosa>=0.10.0
